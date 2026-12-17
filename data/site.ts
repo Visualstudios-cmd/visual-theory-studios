@@ -1,7 +1,7 @@
 /** Studio-wide details. Replace every value marked PLACEHOLDER before launch. */
 export const site = {
   name: "Visual Theory Studios",
-  url: "visualtheory.design", // : your domain
+  url: "https://visualtheory.design", // : your domain
   description:
     "An independent creative studio building digital products, interactive experiences, and things worth experiencing.",
   email: "studio@visualtheory.design", // PLACEHOLDER: your address

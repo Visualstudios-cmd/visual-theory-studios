@@ -4,8 +4,8 @@ export const site = {
   url: "https://visualtheory.design", // : your domain
   description:
     "An independent creative studio building digital products, interactive experiences, and things worth experiencing.",
-  email: "studio@visualtheory.design", // PLACEHOLDER: your address
-  emailIsPlaceholder: true, // set to false once the address is real
+  email: "studio@visualtheory.design",
+  emailIsPlaceholder: false,
   /** Leave href empty until the profile exists. Empty links show as "not linked yet". */
   social: [
     { label: "Instagram", href: "" },

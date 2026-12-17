@@ -8,7 +8,7 @@ export const site = {
   emailIsPlaceholder: false,
   /** Leave href empty until the profile exists. Empty links show as "not linked yet". */
   social: [
-    { label: "Instagram", href: "" },
+    { label: "TikTok", href: "https://www.tiktok.com/@visual.theory.stu" },
     { label: "YouTube", href: "" },
     { label: "GitHub", href: "" },
     { label: "Roblox", href: "" },

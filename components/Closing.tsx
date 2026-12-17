@@ -24,14 +24,15 @@ export function Footer({ cta = true }: { cta?: boolean }) {
       )}
       <div className="shell grid-12 gap-y-10 border-t border-line pb-10 pt-12">
         <p className="soft type-small col-span-12 max-w-[32ch] md:col-span-5">{site.description}</p>
-        <ul className="type-small col-span-6 md:col-span-2 md:col-start-7">
+        <ul className="type-small col-span-5 md:col-span-2 md:col-start-7">
           {nav.map((n) => (
             <li key={n.href}><Link href={n.href} className="nav-link inline-block">{n.label}</Link></li>
           ))}
         </ul>
-        <div className="col-span-6 md:col-span-4">
+        <div className="col-span-7 md:col-span-4">
           <Social />
-          <p className="type-small mt-4"><Email /></p>
+          <p className="type-small mt-4 max-[374px]:text-[0.8125rem]"><Email /></p>
+          {site.phone && <p className="type-small mt-2"><Phone /></p>}
         </div>
         <p className="soft type-small col-span-12">© {new Date().getFullYear()} {site.name}</p>
       </div>
@@ -42,10 +43,14 @@ export function Footer({ cta = true }: { cta?: boolean }) {
 export function Email({ className = "" }: { className?: string }) {
   return (
     <span className={className}>
-      <a href={`mailto:${site.email}`} className="link">{site.email}</a>
+      <a href={`mailto:${site.email}`} className="link [overflow-wrap:anywhere]">{site.email}</a>
       {site.emailIsPlaceholder && <span className="soft"> (placeholder)</span>}
     </span>
   );
+}
+
+export function Phone() {
+  return <a href={`tel:+1${site.phone.replace(/\D/g, "")}`} className="link whitespace-nowrap">{site.phone}</a>;
 }
 
 export function Social() {

@@ -6,6 +6,7 @@ export const site = {
     "An independent creative studio building digital products, interactive experiences, and things worth experiencing.",
   email: "studio@visualtheory.design",
   emailIsPlaceholder: false,
+  phone: "(617) 762-7629", // leave empty to hide it everywhere
   /** Leave href empty until the profile exists. Empty links show as "not linked yet". */
   social: [
     { label: "TikTok", href: "https://www.tiktok.com/@visual.theory.stu" },
